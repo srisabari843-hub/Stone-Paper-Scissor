@@ -155,14 +155,12 @@ The game is intended to work in modern browsers, including:
 - Safari
 
 ## 🤖 AI Disclosure
-
-[Add an honest explanation of whether and how AI tools were used during development.]
+Use claude for debugging and some simple doupt clarification about css.
 
 ## 👨‍💻 Developer
 
 **SRISABARI S**
 
-Bannari Amman Institute of Technology
 
 GitHub: [srisabari843-hub](https://github.com/srisabari843-hub)
 
