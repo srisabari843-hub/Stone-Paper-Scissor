@@ -135,15 +135,15 @@ Alternatively, open the project in VS Code and use the Live Server extension.
 
 ### Main Game Interface
 
-![Stone Paper Scissors Game](assets/screenshots/game-screen.png)
+![Stone Paper Scissors Game](assests/screenshots/game-screen.png)
 
 ### Reset Game
 
-![Reset Game](assets/screenshots/reset_game.png)
+![Reset Game](assests/screenshots/reset_game.png)
 
 ### Score Tracker
 
-![Score Tracker](assets/screenshots/score.png)
+![Score Tracker](assests/screenshots/score.png)
 
 ## 🌐 Browser Support
 
